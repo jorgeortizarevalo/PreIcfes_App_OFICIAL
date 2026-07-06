@@ -1,0 +1,72 @@
+{
+  "Materias": [
+    {
+      "Id": "95c4e302-aecd-4f0c-937f-b32443a659c0",
+      "Nombre": "Matem\u00E1ticas"
+    },
+    {
+      "Id": "a5d5ca51-b0c3-43aa-b799-5dd8360896e8",
+      "Nombre": "Sociales"
+    },
+    {
+      "Id": "a80eb0c9-6f37-465d-b9df-3f75d78e9ddf",
+      "Nombre": "Lectura Cr\u00EDtica"
+    },
+    {
+      "Id": "3ecc92ef-2216-4951-a172-ed03ac2326bf",
+      "Nombre": "Ingl\u00E9s"
+    },
+    {
+      "Id": "4d2c90f3-cc1c-4f52-9d34-1ed1b8455d6e",
+      "Nombre": "F\u00EDsica"
+    },
+    {
+      "Id": "4bc69ae7-ad50-4716-84c1-9c73e6247214",
+      "Nombre": "Ciencias Naturales"
+    }
+  ],
+  "Salones": [
+    {
+      "Id": "998e90bd-2513-4f88-a091-789f5a6dd7a8",
+      "Nombre": "Exitosos 1",
+      "Grado": "11"
+    },
+    {
+      "Id": "3ef3aae0-d47b-4999-abef-a83cf8362930",
+      "Nombre": "Exitosos 2",
+      "Grado": "11"
+    },
+    {
+      "Id": "4d589da9-b029-44ef-8be4-5bdba16f9b22",
+      "Nombre": "Exitosos 3",
+      "Grado": "11"
+    },
+    {
+      "Id": "ff1a5080-2f9f-4471-96c2-397a828accd7",
+      "Nombre": "Exitosos 4",
+      "Grado": "11"
+    },
+    {
+      "Id": "f35d4ab3-97f9-4683-b7ab-f2aefff0e2e2",
+      "Nombre": "Exitosos 5",
+      "Grado": "10"
+    },
+    {
+      "Id": "763c2eb8-6191-4d02-b5b8-12f97a02fb3e",
+      "Nombre": "Exitosos 6",
+      "Grado": "10"
+    },
+    {
+      "Id": "22072d8b-cf6d-42d1-87b0-0e5b57f3f4af",
+      "Nombre": "Exitosos 7",
+      "Grado": "10"
+    },
+    {
+      "Id": "d421876c-f000-4ecb-91cc-9ab741ebf19e",
+      "Nombre": "Exitosos 8",
+      "Grado": "10"
+    }
+  ],
+  "Profesores": [],
+  "Sesiones": []
+}

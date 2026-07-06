@@ -1,0 +1,40 @@
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.csproj.AssemblyReference.cache
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.AssemblyInfoInputs.cache
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.AssemblyInfo.cs
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.csproj.CoreCompileInputs.cache
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.exe
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.deps.json
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.runtimeconfig.json
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.dll
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.pdb
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\QuestPDF.dll
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\SkiaSharp.dll
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\HarfBuzzSharp.dll
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\SkiaSharp.HarfBuzz.dll
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfes.862842C0.Up2Date
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\MiAppEscritorio.dll
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\refint\MiAppEscritorio.dll
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\MiAppEscritorio.pdb
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.genruntimeconfig.cache
+C:\Users\JORGE ORTIZ\Desktop\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\ref\MiAppEscritorio.dll
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.exe
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.deps.json
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.runtimeconfig.json
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.dll
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\MiAppEscritorio.pdb
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\QuestPDF.dll
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\SkiaSharp.dll
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\HarfBuzzSharp.dll
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\bin\Release\net10.0-windows\SkiaSharp.HarfBuzz.dll
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.csproj.AssemblyReference.cache
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.AssemblyInfoInputs.cache
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.AssemblyInfo.cs
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.csproj.CoreCompileInputs.cache
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfes.862842C0.Up2Date
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\MiAppEscritorio.dll
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\refint\MiAppEscritorio.dll
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\MiAppEscritorio.pdb
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\PreIcfesApp.genruntimeconfig.cache
+D:\PROGRAMACION\C#\1. PreIcfes App OFICIAL\src\obj\Release\net10.0-windows\ref\MiAppEscritorio.dll

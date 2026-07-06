@@ -1,0 +1,113 @@
+{
+  "Materias": [
+    {
+      "Id": "fb3b75eb-d4c3-49bf-9aa3-b48cc06c4917",
+      "Nombre": "Matem\u00E1ticas"
+    },
+    {
+      "Id": "a5399072-592a-4f28-9943-90f53e01debd",
+      "Nombre": "Sociales"
+    },
+    {
+      "Id": "80f60c18-5edf-4f4e-b2f7-62b61a8bbfeb",
+      "Nombre": "Lectura Cr\u00EDtica"
+    },
+    {
+      "Id": "ecb67cdf-6073-4f55-9a90-0e0138d6d142",
+      "Nombre": "Ingl\u00E9s"
+    },
+    {
+      "Id": "cefa0049-cfde-402c-b131-8e9d25a658c3",
+      "Nombre": "F\u00EDsica"
+    },
+    {
+      "Id": "3ac0288d-cf94-4b96-94bf-88a7b2bc12c7",
+      "Nombre": "Ciencias Naturales"
+    }
+  ],
+  "Salones": [
+    {
+      "Id": "ade81a7f-e752-4b6c-b69c-40b3c1382549",
+      "Nombre": "Exitosos 1",
+      "Grado": "11"
+    },
+    {
+      "Id": "64c1b1d9-6633-4b6f-91f4-9b88a27eee53",
+      "Nombre": "Exitosos 2",
+      "Grado": "11"
+    },
+    {
+      "Id": "93679baa-4695-4c72-b2c4-ade6c9ad91c0",
+      "Nombre": "Exitosos 3",
+      "Grado": "11"
+    },
+    {
+      "Id": "3b7c29c4-ed9c-4808-b95b-2f08d6b6d5e3",
+      "Nombre": "Exitosos 4",
+      "Grado": "11"
+    },
+    {
+      "Id": "c8320671-79d8-479b-94f6-cf658b076c8e",
+      "Nombre": "Exitosos 5",
+      "Grado": "10"
+    },
+    {
+      "Id": "e1940026-bc0b-4600-889a-1b63bbac3784",
+      "Nombre": "Exitosos 6",
+      "Grado": "10"
+    },
+    {
+      "Id": "bb1a07a7-416e-48d6-8ad6-1aec280e6417",
+      "Nombre": "Exitosos 7",
+      "Grado": "10"
+    },
+    {
+      "Id": "091d635c-abc8-4b06-9587-31d03a37927e",
+      "Nombre": "Exitosos 8",
+      "Grado": "10"
+    }
+  ],
+  "Profesores": [
+    {
+      "Id": "7763c67e-9cbc-43b4-9d73-084a9d146af9",
+      "Nombre": "Jorge",
+      "MateriasIds": [
+        "fb3b75eb-d4c3-49bf-9aa3-b48cc06c4917"
+      ],
+      "MaxClasesDia": 4,
+      "DisponibleDesde": "08:00:00",
+      "DisponibleHasta": "12:00:00"
+    }
+  ],
+  "Sesiones": [
+    {
+      "Id": "cf438c21-b67e-469e-a011-37d2c47a69cd",
+      "Nombre": "S\u00E1bado 1",
+      "Clases": [
+        {
+          "Id": "a3d975c3-8c58-4380-806e-4a767753e970",
+          "SalonId": "64c1b1d9-6633-4b6f-91f4-9b88a27eee53",
+          "ProfesorId": "7763c67e-9cbc-43b4-9d73-084a9d146af9",
+          "MateriaId": "80f60c18-5edf-4f4e-b2f7-62b61a8bbfeb",
+          "HoraInicio": "08:00:00",
+          "HoraFin": "09:50:00",
+          "BloqueHorario": "08:00 - 09:50"
+        }
+      ],
+      "FechaCreacion": "2026-07-06T14:59:57.6583461-05:00"
+    },
+    {
+      "Id": "40c11758-eec4-4f24-bbd3-af346ee8a656",
+      "Nombre": "S\u00E1bado 2",
+      "Clases": [],
+      "FechaCreacion": "2026-07-06T17:33:02.2826219-05:00"
+    },
+    {
+      "Id": "c27d65f0-752a-4709-af2f-2bd3d91f5975",
+      "Nombre": "S\u00E1bado 3",
+      "Clases": [],
+      "FechaCreacion": "2026-07-06T18:26:23.6809674-05:00"
+    }
+  ],
+  "ModoPreIcfes": false
+}

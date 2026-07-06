@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>MiAppEscritorio</AssemblyName>
+    <RootNamespace>MiAppEscritorio</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyTitle>Pre-ICFES System</AssemblyTitle>
+    <Product>Pre-ICFES System</Product>
+    <Company>D&amp;J SAS</Company>
+    <Version>2.0.0</Version>
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="QuestPDF">
+      <HintPath>..\QuestPDF.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Logo de la empresa embebido en el ejecutable para que esté siempre disponible. -->
+    <EmbeddedResource Include="..\logo.jpg" LogicalName="logo.jpg" />
+  </ItemGroup>
+</Project>

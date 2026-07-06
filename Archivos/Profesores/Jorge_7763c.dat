@@ -1,0 +1,10 @@
+{
+  "Id": "7763c67e-9cbc-43b4-9d73-084a9d146af9",
+  "Nombre": "Jorge",
+  "MateriasIds": [
+    "fb3b75eb-d4c3-49bf-9aa3-b48cc06c4917"
+  ],
+  "MaxClasesDia": 4,
+  "DisponibleDesde": "08:00:00",
+  "DisponibleHasta": "12:00:00"
+}
